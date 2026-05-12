@@ -13,15 +13,24 @@ public class GradeCalculator {
         int marks = sc.nextInt();
 
         String grade;
-        if (marks >= 90) {
+        if (marks >= 90) 
+        {
             grade = "A+";
-        } else if (marks >= 80) {
+        } 
+        else if (marks >= 80) 
+        {
             grade = "A";
-        } else if (marks >= 70) {
+        }
+        else if (marks >= 70) 
+        {
             grade = "B";
-        } else if (marks >= 60) {
+        } 
+        else if (marks >= 60) 
+        {
             grade = "C";
-        } else {
+        }
+        else 
+        {
             grade = "F";
         }
 
